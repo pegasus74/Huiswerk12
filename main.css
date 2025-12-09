@@ -1,0 +1,60 @@
+header {
+background-color: #A020F0;
+width: 100%;
+height: 50px;
+}
+
+footer {
+background-color: #FFDF00;
+width: 100%;
+height: 50px;
+}
+
+.a {
+    background-color: #b4a7a7;
+}
+
+.b {
+    background-color: #6b653c;
+}
+
+.c {
+    background-color: rgb(197, 131, 153);
+}
+.d {
+    background-color: #dbca5a;
+}
+.e {
+    background-color: rgb(109, 74, 31);
+}
+.f {
+    background-color: cadetblue;
+}
+.g {
+    background-color: #6a4880;
+}
+.h {
+    background-color: rgb(196, 16, 52);
+}
+.i {
+    background-color: deeppink;
+}
+
+.j {
+    background-color: #3b5985;
+}
+.k {
+    background-color: #804877;
+}
+.l {
+    background-color: #862341;
+}
+.m {
+    background-color: #1bd603;
+}
+.n {
+    background-color: #f57be1;
+}
+.o {
+    background-color: #ffed7a;
+}
